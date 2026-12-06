@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-01T15:50:55",
+  "qubit": "Q1",
+  "qubit_IF_Hz": 53565521,
+  "res_IF_Hz": -233790612,
+  "drive_op": "saturation",
+  "thermalization_ns": 200000,
+  "part1": {
+    "f_R_MHz": 5.267947266935215,
+    "f_R_err_MHz": 0.0020806090133665845,
+    "tau_R_us": 56.87471505821928,
+    "tau_R_err_us": 41.93126342924713,
+    "t_pi_ns": 94.91363042646589,
+    "t_pi_err_ns": 0.037486737233711646,
+    "oscillation_clear": true,
+    "residual_rms": 5.393694530441106e-06,
+    "amplitude_over_rms": 17.13929409137847,
+    "neighbour_correlation": 0.0903455748584339
+  },
+  "pi_pulse": {
+    "op": "saturation",
+    "duration_cycles": 24,
+    "duration_ns": 96,
+    "amp_scale": 0.9886836502756863
+  },
+  "part2": {
+    "center_0": [
+      0.0001138127438724041,
+      -0.0003296720087528229
+    ],
+    "center_1": [
+      0.00020933468341827392,
+      -0.0004908817313611508
+    ],
+    "separation_angle_rad": -1.0358860061780717,
+    "threshold": 0.0004300063880666617,
+    "P00": 0.9166,
+    "P11": 0.9406,
+    "F_RO": 0.9286,
+    "n_shots": 5000
+  },
+  "part3": {
+    "gate": "X (NOT)",
+    "p": 0.9975766580476848,
+    "p_err": 0.001097274040124977,
+    "F_gate": 0.9987883290238424,
+    "F_gate_err": 0.0005486370200624885,
+    "over_rotation_deg": -7.724920305710402e-06,
+    "over_rotation_err_deg": 11090.548852196798,
+    "odd_even_contrast": 0.8420000000000002,
+    "N_max": 40,
+    "n_avg": 1000,
+    "fit_weighting": "binomial error per point",
+    "chi2_red": 1.26401576276793
+  }
+}

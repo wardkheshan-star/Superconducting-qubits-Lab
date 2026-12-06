@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-01T16:01:59",
+  "qubit": "Q1",
+  "qubit_IF_Hz": 53565521,
+  "res_IF_Hz": -233790612,
+  "drive_op": "saturation",
+  "thermalization_ns": 400000,
+  "pi_pulse": {
+    "duration_ns": 96,
+    "amp_scale": 0.9886458333333333
+  },
+  "pi2_pulse": {
+    "duration_ns": 48,
+    "amp_scale": 0.9886458333333333
+  },
+  "section3_inputs": {
+    "f_R_MHz": 5.268,
+    "t_pi_ns": 94.91,
+    "tau_R_us": 56.9,
+    "F_gate": 0.9988
+  },
+  "part1_T1": {
+    "T1_us": 59.86766030199906,
+    "T1_err_us": 3.3408337110550637,
+    "residual_rms": 0.029867028741675433,
+    "dof": 48,
+    "neighbour_correlation": -0.029056718436271785
+  },
+  "part2_ramsey": {
+    "best_envelope": "Gaussian",
+    "T2star_us": 11.381207711039306,
+    "T2star_err_us": 0.41687861973095436,
+    "fringe_freq_MHz": 1.2845418475892094,
+    "fringe_freq_err_MHz": 0.0012096865851808647,
+    "detuning_MHz": 1.0,
+    "qubit_offset_kHz": 284.5418475892094,
+    "both_fits": {
+      "exponential": {
+        "T2star_us": 9.509699211672377,
+        "T2star_err_us": 0.5070858365748143,
+        "ssr": 1.9308749359770672
+      },
+      "Gaussian": {
+        "T2star_us": 11.381207711039306,
+        "T2star_err_us": 0.41687861973095436,
+        "ssr": 1.8555552068531267
+      }
+    },
+    "residual_rms": 0.06845250522699173,
+    "dof": 396,
+    "neighbour_correlation": 0.5196620700967102
+  },
+  "part3_echo": {
+    "T2_us": 19.57022380183054,
+    "T2_err_us": 1.6341510674547368,
+    "T2_over_T2star": 1.71952083633868,
+    "T2_over_2T1": 0.16344570426762664,
+    "residual_rms": 0.029276445732760066,
+    "dof": 38,
+    "neighbour_correlation": 0.3051648264729073
+  },
+  "part4_timescales": {
+    "pi-pulse duration": 9.491000000000001e-08,
+    "T2* (Ramsey)": 1.1381207711039305e-05,
+    "Rabi decay time": 5.6899999999999994e-05,
+    "T2 (echo)": 1.957022380183054e-05,
+    "T1": 5.9867660301999053e-05,
+    "Shor depth x pi pulse (no QEC)": 203.41959163904002,
+    "Shor with surface code (GE21)": 28800.0,
+    "shor_toffolis": 2624225017.856,
+    "shor_depth": 2143289344.0,
+    "pi_pulses_within_T2": 206.19770099916278,
+    "expected_errors_without_QEC": 2571947.2127999547
+  }
+}
